@@ -1,0 +1,9 @@
+# Firecrawl 웹 크롤링 서비스 의존성
+
+# Firecrawl SDK
+firecrawl-py>=1.0.0
+
+# 추가 유틸리티
+python-dotenv>=1.0.0
+requests>=2.31.0
+pydantic>=2.0.0
